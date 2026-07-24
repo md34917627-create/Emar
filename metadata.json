@@ -1,0 +1,6 @@
+{
+  "name": "AI Trading Screen Assistant",
+  "description": "Real-time AI mobile screen and chart analyzer for TradingView, MT5, and Binance. Detects market structure, liquidity sweeps, fake breakouts, and risk levels with disciplined trading advice.",
+  "requestFramePermissions": ["display-capture", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
